@@ -1,0 +1,52 @@
+# ============================================================================
+# Git 忽略文件配置
+# ============================================================================
+
+# 构建目录
+build/
+cmake-build-*/
+
+# 编译输出
+bin/
+lib/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+
+# IDE 配置文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CMake 生成文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# 输出文件
+*.pcm
+*.yuv
+*.rgb
+*.wav
+output/
+
+# 测试媒体文件（根据需要调整）
+# test_media/*.mp4
+# test_media/*.mp3
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+temp/
